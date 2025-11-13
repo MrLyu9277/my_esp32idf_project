@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/CMakeFiles/bootloader
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/CMakeFiles/bootloader.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/CMakeFiles/bootloader-complete.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

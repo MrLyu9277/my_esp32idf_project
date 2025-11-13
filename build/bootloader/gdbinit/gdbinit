@@ -1,0 +1,2 @@
+source D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader/gdbinit/symbols
+source D:/project_files/esp32_project/esp32s3-board/helloworld/build/bootloader/gdbinit/connect
