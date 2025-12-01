@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=d:\espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='d:\project_files\esp32_project\esp32s3-board\helloworld\sdkconfig' -DCCACHE_ENABLE=1 D:\project_files\esp32_project\esp32s3-board\helloworld

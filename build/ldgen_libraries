@@ -1,4 +1,4 @@
-D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/riscv/libriscv.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/xtensa/libxtensa.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/cxx/libcxx.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/newlib/libnewlib.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/freertos/libfreertos.a
@@ -10,7 +10,7 @@ D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/hal/libhal
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_rom/libesp_rom.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_common/libesp_common.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_system/libesp_system.a
-D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/riscv/libriscv.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/xtensa/libxtensa.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/spi_flash/libspi_flash.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/bootloader_support/libbootloader_support.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/mbedtls/libmbedtls.a
@@ -39,9 +39,12 @@ D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_bootlo
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_mm/libesp_mm.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_gdbstub/libesp_gdbstub.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/driver/libdriver.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_pcnt/libesp_driver_pcnt.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_gptimer/libesp_driver_gptimer.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_spi/libesp_driver_spi.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_mcpwm/libesp_driver_mcpwm.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_i2s/libesp_driver_i2s.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_sdmmc/libesp_driver_sdmmc.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/sdmmc/libsdmmc.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_sdspi/libesp_driver_sdspi.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_rmt/libesp_driver_rmt.a
@@ -109,8 +112,11 @@ D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/unity/libu
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/cmock/libcmock.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/unity/libunity.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/console/libconsole.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_pcnt/libesp_driver_pcnt.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_mcpwm/libesp_driver_mcpwm.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_i2s/libesp_driver_i2s.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/sdmmc/libsdmmc.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_sdmmc/libesp_driver_sdmmc.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_sdspi/libesp_driver_sdspi.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_rmt/libesp_driver_rmt.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_tsens/libesp_driver_tsens.a
@@ -123,6 +129,7 @@ D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/http_parse
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp-tls/libesp-tls.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_adc/libesp_adc.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_cam/libesp_driver_cam.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_driver_touch_sens/libesp_driver_touch_sens.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_eth/libesp_eth.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/esp_hid/libesp_hid.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/tcp_transport/libtcp_transport.a
@@ -145,8 +152,11 @@ D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/wear_level
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/json/libjson.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/mqtt/libmqtt.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/nvs_sec_provider/libnvs_sec_provider.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/perfmon/libperfmon.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/rt/librt.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/spiffs/libspiffs.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/touch_element/libtouch_element.a
+D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/usb/libusb.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/wifi_provisioning/libwifi_provisioning.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/json/libjson.a
 D:/project_files/esp32_project/esp32s3-board/helloworld/build/esp-idf/main/libmain.a
